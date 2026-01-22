@@ -38,7 +38,7 @@ docker run --rm -d --network host --privileged --name nomachine-xfce4 -e PASSWOR
 clear
 echo "NoMachine: https://www.nomachine.com/download"
 echo Done! NoMachine Information:
-echo IP Address:
+echo "IP Address: $env:NGROK_IP"
 curl --silent --show-error http://127.0.0.1:4040/api/tunnels | sed -nE 's/.*public_url":"tcp:..([^"]*).*/\1/p' 
 echo User: user
 echo Passwd: 123456
